@@ -3509,3 +3509,19 @@ h5 {
     }
 
 }
+
+
+html,
+body {
+    overflow-x: clip;
+}
+
+@media (max-width: 767px) {
+
+    .site-header,
+    section,
+    .site-footer {
+        overflow-x: clip;
+    }
+
+}
